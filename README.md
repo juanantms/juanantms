@@ -46,4 +46,4 @@ Control de los brazos robóticos **Stäubli TX-90 y TX2-90** con ROS y MoveIt: p
 | [IG](https://github.com/juanantms/IG) | Informática Gráfica |
 | [TSI](https://github.com/juanantms/TSI) | Técnicas de los Sistemas Inteligentes |
 | [PDOO](https://github.com/juanantms/PDOO) | Programación y Diseño Orientado a Objetos |
-| [CUIA](https://github.com/juanantms/CUIA) | Computación Ubicua e Inteligencia Artificial |
+| [CUIA](https://github.com/juanantms/CUIA) | Computación Ubicua e Inteligencia Ambiental: asistente turístico de Granada |
